@@ -1,0 +1,52 @@
+body{
+     display:flex;
+     justify-content:center; 
+     align-items:center;
+     height:100vh;
+    background-color: rgb(246, 231, 250);
+}
+h1{
+    font-family: "Kavoon", serif;
+    text-shadow: 2px 0px 3px rgb(147, 85, 127);
+  cursor: pointer;
+}
+    .box{
+        background-image: url(./Floral\ bg\ img.jpeg);
+     background-repeat: no-repeat;
+     background-size: cover; 
+        /* background:white; */
+        padding:75px;
+        border-radius:10px;
+        text-align:center;
+        box-shadow:0 0 10px rgba(0,0,0,0.2);
+        border: 5px double rgb(63, 23, 51);
+        width: 85%;
+        max-width: 550px;
+        box-shadow:0 0 8px rgb(147, 85, 127) ;
+        }
+    input {
+        padding:10px;
+        text-align:center;
+        width: 60%;
+        max-width: 400px;
+          box-shadow:4px 4px 6px rgb(215, 165, 199) ;
+          border: 3px solid black;
+    }
+    button {
+        padding:10px 15px;
+         margin:5px;
+          border:2px solid rgb(63, 23, 51);
+           border-radius:5px;
+            cursor:pointer;
+             background:#c1bbbb;
+              color:black;
+              font-size: 20px;
+           box-shadow:4px 4px 6px rgb(206, 134, 183);
+           font-weight: bold;
+          font-family: 'Times New Roman', Times, serif;
+            }
+    button:hover {
+        background:rgb(63, 23, 51);
+        color: white;
+    }
+  

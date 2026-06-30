@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script> -->
+     <link rel="stylesheet" href="style.css">
+    <title>City/Password</title>
+</head>
+<body>
+    <center>
+     <div class="box">
+        <h1>🗝Random Password Generator</h1>
+        <input type="text" placeholder="Length" id="length" max="30" min="4"><br>
+        <br>
+        <input type="text" id="Password" readonly><br>
+        <br>
+        <button id="generate" onclick="generate()">Generate</button>
+
+        <button id="copy" onclick="copyPassword()">Copy</button>
+
+     </div>
+</center>
+
+
+   <script src="./app.js"></script>
+</body>
+</html>
